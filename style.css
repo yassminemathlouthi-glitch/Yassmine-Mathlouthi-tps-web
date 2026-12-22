@@ -1,0 +1,190 @@
+/* Feuille de style de la To-Do List */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+    color: #222222;
+    margin: 0;
+    padding: 0;
+}
+
+#entete-todo {
+    background-color: #1f4e78;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+}
+
+#entete-todo h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+#conteneur-todo {
+    width: 85%;
+    max-width: 650px;
+    margin: 30px auto;
+    background-color: #ffffff;
+    border: 2px solid #1f4e78;
+    padding: 25px;
+}
+
+#zone-ajout label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.ligne-ajout {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    grid-gap: 10px;
+}
+
+#champ-tache {
+    padding: 10px;
+    border: 1px solid #999999;
+    font-size: 15px;
+}
+
+#champ-tache:focus {
+    border: 2px solid #1f4e78;
+}
+
+#btn-ajouter {
+    background-color: #1f4e78;
+    color: #ffffff;
+    border: 1px solid #1f4e78;
+    padding: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#btn-ajouter:hover {
+    background-color: #163a5a;
+}
+
+.erreur {
+    color: red;
+    font-size: 14px;
+    margin-top: 6px;
+}
+
+#zone-filtres {
+    margin: 20px 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 10px;
+}
+
+.btn-filtre {
+    background-color: #e6ecf2;
+    color: #1f4e78;
+    border: 1px solid #1f4e78;
+    padding: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-filtre:hover {
+    background-color: #d0dfec;
+}
+
+.actif {
+    background-color: #1f4e78;
+    color: #ffffff;
+}
+
+#compteur-taches {
+    font-weight: bold;
+    color: #1f4e78;
+    border-bottom: 2px solid #1f4e78;
+    padding-bottom: 6px;
+}
+
+#liste-taches {
+    list-style-type: none;
+    padding: 0;
+    margin: 15px 0 0 0;
+}
+
+.item-tache {
+    display: grid;
+    grid-template-columns: 3fr 1fr 1fr;
+    grid-gap: 8px;
+    align-items: center;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #cccccc;
+    background-color: #fafbfc;
+}
+
+.texte-tache {
+    cursor: pointer;
+    margin: 0;
+}
+
+.terminee {
+    text-decoration: line-through;
+    color: #777777;
+}
+
+.btn-action {
+    padding: 6px;
+    border: 1px solid #333333;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-terminer {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.btn-supprimer {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+#pied-todo {
+    text-align: center;
+    padding: 15px;
+}
+
+#pied-todo a {
+    color: #1f4e78;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+#pied-todo a:hover {
+    text-decoration: underline;
+}
+/* Tablette */
+@media (max-width: 900px) {
+    #conteneur-todo {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .ligne-ajout {
+        grid-template-columns: 2fr 1fr;
+    }
+
+    .item-tache {
+        grid-template-columns: 2fr 1fr 1fr;
+    }
+}
+
+/* Téléphone */
+@media (max-width: 600px) {
+    #conteneur-todo {
+        width: 92%;
+        padding: 15px;
+    }
+
+    .ligne-ajout,
+    #zone-filtres,
+    .item-tache {
+        grid-template-columns: 1fr;
+    }
+}

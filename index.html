@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List - Gestion de tâches</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <header id="entete-todo">
+        <h1>Ma To-Do List</h1>
+        <p>Organisez vos tâches quotidiennes simplement.</p>
+    </header>
+
+    <main id="conteneur-todo">
+        <section id="zone-ajout">
+            <label for="champ-tache">Nouvelle tâche :</label>
+            <div class="ligne-ajout">
+                <input type="text" id="champ-tache" placeholder="Ex : Réviser le cours de JavaScript">
+                <button type="button" id="btn-ajouter">Ajouter</button>
+            </div>
+            <p id="message-erreur" class="erreur"></p>
+        </section>
+
+        <section id="zone-filtres">
+            <button type="button" id="filtre-toutes" class="btn-filtre actif">Toutes</button>
+            <button type="button" id="filtre-actives" class="btn-filtre">Actives</button>
+            <button type="button" id="filtre-terminees" class="btn-filtre">Terminées</button>
+        </section>
+
+        <section id="zone-liste">
+            <p id="compteur-taches">0 tâche(s) restante(s)</p>
+            <ul id="liste-taches"></ul>
+        </section>
+    </main>
+
+    <footer id="pied-todo">
+        <p><a href="../index.html">Retour à l'accueil</a></p>
+    </footer>
+</body>
+</html>
