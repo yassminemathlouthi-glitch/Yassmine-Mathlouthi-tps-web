@@ -1,0 +1,273 @@
+/* Feuille de style du CV / Portfolio */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f6f4ef;
+    color: #1c1e1d;
+    margin: 0;
+    padding: 0;
+}
+
+.conteneur {
+    width: 90%;
+    margin: 0 auto;
+}
+
+#entete-cv {
+    background-color: #0f766e;
+    color: #ffffff;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+}
+
+#entete-cv h1 {
+    display: inline-block;
+    margin: 0;
+    font-size: 24px;
+}
+
+#nav-cv {
+    float: right;
+    margin-top: 4px;
+}
+
+#nav-cv a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-right: 15px;
+    font-weight: bold;
+}
+
+#nav-cv a:hover {
+    text-decoration: underline;
+}
+
+#btn-theme {
+    background-color: #ffffff;
+    color: #0f766e;
+    border: 1px solid #ffffff;
+    padding: 5px 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.bloc-cv {
+    width: 85%;
+    margin: 30px auto;
+    background-color: #ffffff;
+    border: 1px solid #d5d0c6;
+    padding: 25px;
+    overflow: hidden;
+}
+
+h2 {
+    color: #0f766e;
+    border-bottom: 2px solid #0f766e;
+    padding-bottom: 5px;
+}
+
+#photo-profil {
+    float: right;
+    width: 150px;
+    border: 3px solid #0f766e;
+    margin-left: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th,
+td {
+    border: 1px solid #1c1e1d;
+    padding: 10px;
+    text-align: left;
+}
+
+.en-tete-tab {
+    background-color: #0f766e;
+    color: #ffffff;
+}
+
+.ligne-paire {
+    background-color: #f0f7f6;
+}
+
+.ligne-impaire {
+    background-color: #e4efed;
+}
+
+.carte-exp {
+    border-left: 4px solid #0f766e;
+    padding-left: 15px;
+    margin-top: 15px;
+}
+
+.grille-comp {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 15px;
+    margin-top: 15px;
+}
+
+.barre-fond {
+    width: 100%;
+    height: 16px;
+    background-color: #ddd7cb;
+    border: 1px solid #999;
+}
+
+.barre-niveau {
+    width: 0%;
+    height: 16px;
+    background-color: #0f766e;
+}
+
+#btn-afficher-comp {
+    background-color: #0f766e;
+    color: #ffffff;
+    border: 1px solid #0f766e;
+    padding: 8px 14px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.grille-projets {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 20px;
+    margin-top: 15px;
+}
+
+.carte-projet {
+    border: 2px solid #0f766e;
+    padding: 15px;
+}
+
+.carte-projet a {
+    color: #0f766e;
+    font-weight: bold;
+}
+
+fieldset {
+    border: 2px solid #0f766e;
+    padding: 15px;
+}
+
+legend {
+    color: #0f766e;
+    font-weight: bold;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #aaa;
+    margin-top: 4px;
+}
+
+input:focus,
+textarea:focus {
+    border: 2px solid #0f766e;
+}
+
+#btn-envoyer {
+    background-color: #0f766e;
+    color: #ffffff;
+    border: 1px solid #0f766e;
+    padding: 10px 20px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.erreur {
+    color: red;
+    font-size: 14px;
+    margin: 4px 0;
+}
+
+#c-confirmation {
+    color: green;
+    font-weight: bold;
+}
+
+#btn-haut {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #0f766e;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#pied-cv {
+    background-color: #1c1e1d;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+}
+
+#pied-cv a {
+    color: #5eead4;
+}
+/*Tablette) */
+@media (max-width: 900px) {
+    .bloc-cv {
+        width: 92%;
+    }
+
+    #nav-cv {
+        float: none;
+        margin-top: 10px;
+    }
+
+    #nav-cv a {
+        display: inline-block;
+        margin-bottom: 6px;
+    }
+}
+
+/* Téléphone*/
+@media (max-width: 600px) {
+    #entete-cv {
+        text-align: center;
+    }
+
+    #nav-cv a {
+        display: block;
+        margin: 6px 0;
+    }
+
+    #photo-profil {
+        float: none;
+        display: block;
+        margin: 0 auto 15px auto;
+    }
+
+    .grille-comp,
+    .grille-projets {
+        grid-template-columns: 1fr;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th,
+    td {
+        padding: 6px;
+    }
+}

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prénom Nom - CV et Portfolio</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <header id="entete-cv">
+        <div class="conteneur">
+            <h1>Prénom Nom</h1>
+            <nav id="nav-cv">
+                <a href="#presentation">Présentation</a>
+                <a href="#formation">Formation</a>
+                <a href="#experiences">Expériences</a>
+                <a href="#competences">Compétences</a>
+                <a href="#projets">Projets</a>
+                <a href="#contact">Contact</a>
+                <button type="button" id="btn-theme">Mode sombre</button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="presentation" class="bloc-cv">
+            <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=600&q=80" alt="Photo de Prénom Nom" id="photo-profil">
+            <h2>À propos de moi</h2>
+            <p>Étudiant(e) en Économie Numérique à l'ESEN La Manouba. Passionné(e) par le développement web front-end (HTML5, CSS3 et JavaScript).</p>
+        </section>
+
+        <section id="formation" class="bloc-cv">
+            <h2>Formation</h2>
+            <table>
+                <tr class="en-tete-tab">
+                    <th>Période</th>
+                    <th>Diplôme</th>
+                    <th>Établissement</th>
+                </tr>
+                <tr class="ligne-paire">
+                    <td>2025 - Présent</td>
+                    <td>Licence en Business Computing</td>
+                    <td>ESEN La Manouba</td>
+                </tr>
+                <tr class="ligne-impaire">
+                    <td>2024</td>
+                    <td>Baccalauréat</td>
+                    <td>Lycée [Nom du lycée], Tunis</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="experiences" class="bloc-cv">
+            <h2>Expériences &amp; Stages</h2>
+            <article class="carte-exp">
+                <h3>Stage d'initiation Développement Web (Été 2026)</h3>
+                <p>Intégration de pages HTML/CSS et scripts JavaScript de validation de formulaires.</p>
+            </article>
+            <article class="carte-exp">
+                <h3>Membre actif - ESEN Tech Club (2025 - 2026)</h3>
+                <p>Participation aux ateliers d'initiation au développement web et à GitHub.</p>
+            </article>
+        </section>
+
+        <section id="competences" class="bloc-cv">
+            <h2>Compétences</h2>
+            <button type="button" id="btn-afficher-comp">Afficher les niveaux</button>
+            <div class="grille-comp">
+                <div class="comp-item">
+                    <p>HTML5</p>
+                    <div class="barre-fond"><div class="barre-niveau" id="barre-html"></div></div>
+                </div>
+                <div class="comp-item">
+                    <p>CSS3</p>
+                    <div class="barre-fond"><div class="barre-niveau" id="barre-css"></div></div>
+                </div>
+                <div class="comp-item">
+                    <p>JavaScript</p>
+                    <div class="barre-fond"><div class="barre-niveau" id="barre-js"></div></div>
+                </div>
+                <div class="comp-item">
+                    <p>Git / GitHub</p>
+                    <div class="barre-fond"><div class="barre-niveau" id="barre-git"></div></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projets" class="bloc-cv">
+            <h2>Mes Projets</h2>
+            <div class="grille-projets">
+                <article class="carte-projet">
+                    <h3>Site Restaurant</h3>
+                    <p>Site vitrine Dar El Medina avec carte en grille et formulaire de réservation.</p>
+                    <a href="../restaurant/">Voir le projet</a>
+                </article>
+                <article class="carte-projet">
+                    <h3>Pierre-Feuille-Ciseaux</h3>
+                    <p>Jeu interactif contre l'ordinateur avec scores et historique des manches.</p>
+                    <a href="../pierre-feuille-ciseaux/">Voir le projet</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="bloc-cv">
+            <h2>Contact</h2>
+            <form id="form-contact">
+                <fieldset>
+                    <legend>Envoyer un message</legend>
+                    <label for="c-nom">Nom :</label>
+                    <input type="text" id="c-nom" name="nom">
+                    <p class="erreur" id="c-err-nom"></p>
+
+                    <label for="c-email">E-mail :</label>
+                    <input type="text" id="c-email" name="email">
+                    <p class="erreur" id="c-err-email"></p>
+
+                    <label for="c-msg">Message :</label>
+                    <textarea id="c-msg" name="message" rows="4"></textarea>
+                    <p class="erreur" id="c-err-msg"></p>
+
+                    <input type="submit" value="Envoyer" id="btn-envoyer">
+                    <p id="c-confirmation"></p>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <button type="button" id="btn-haut">Haut</button>
+
+    <footer id="pied-cv">
+        <p>2026 Prénom Nom - ESEN La Manouba - <a href="../index.html">Accueil TP</a></p>
+    </footer>
+</body>
+</html>
