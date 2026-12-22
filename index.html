@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shifumi Arena - Pierre Feuille Ciseaux</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <header id="entete-jeu">
+        <h1>Shifumi Arena</h1>
+        <p>Premier à 5 points gagne la partie !</p>
+    </header>
+
+    <main id="arene">
+        <section id="tableau-scores">
+            <div class="carte-score">
+                <h2>Toi</h2>
+                <p id="score-joueur" class="valeur-score">0</p>
+            </div>
+            <div class="carte-score">
+                <h2>Manche</h2>
+                <p id="num-manche" class="valeur-score">0</p>
+            </div>
+            <div class="carte-score">
+                <h2>Ordi</h2>
+                <p id="score-ordi" class="valeur-score">0</p>
+            </div>
+        </section>
+
+        <section id="zone-duel">
+            <div class="combattant">
+                <p id="affichage-joueur" class="bulle-choix">?</p>
+                <p>Ton choix</p>
+            </div>
+            <div id="resultat-box">
+                <p id="message-resultat">Fais ton premier coup !</p>
+            </div>
+            <div class="combattant">
+                <p id="affichage-ordi" class="bulle-choix">?</p>
+                <p>Choix Ordi</p>
+            </div>
+        </section>
+
+        <section id="zone-boutons">
+            <h2>Choisis ton coup</h2>
+            <div class="grille-choix">
+                <button type="button" id="btn-pierre" class="btn-choix">Pierre</button>
+                <button type="button" id="btn-feuille" class="btn-choix">Feuille</button>
+                <button type="button" id="btn-ciseaux" class="btn-choix">Ciseaux</button>
+            </div>
+            <button type="button" id="btn-reset">Rejouer / Réinitialiser</button>
+        </section>
+
+        <section id="zone-historique">
+            <h2>Historique des manches</h2>
+            <ul id="liste-historique"></ul>
+        </section>
+    </main>
+
+    <footer id="pied-jeu">
+        <p><a href="../index.html">Retour à l'accueil</a></p>
+    </footer>
+</body>
+</html>
