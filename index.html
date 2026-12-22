@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dar El Medina - Restaurant Tunisien</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <header id="entete">
+        <div class="conteneur">
+            <h1 id="logo">Dar El Medina</h1>
+            <button id="btn-menu" type="button">Menu</button>
+            <nav id="navigation">
+                <a href="#accueil">Accueil</a>
+                <a href="#carte">La Carte</a>
+                <a href="#apropos">À propos</a>
+                <a href="#reservation">Réservation</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="accueil">
+            <h2>Saveurs Authentiques de Tunisie</h2>
+            <p>Une cuisine traditionnelle préparée chaque jour avec des produits frais.</p>
+            <a href="#reservation" class="bouton">Réserver une table</a>
+        </section>
+
+        <section id="carte">
+            <h2>Notre Carte</h2>
+            <div class="grille-plats">
+                <article class="carte-plat">
+                    <img src="images/couscous.jpg" alt="Couscous royal tunisien">
+                    <h3>Couscous Royal</h3>
+                    <p>Semoule fine, agneau fondant, légumes de saison et pois chiches.</p>
+                    <p class="prix">24 DT</p>
+                </article>
+
+                <article class="carte-plat">
+                    <img src="images/brik.jfif" alt="Brik croustillant à l'œuf et au thon">
+                    <h3>Brik à l'Œuf &amp; Thon</h3>
+                    <p>Feuille dorée garnie de thon, persil, câpres et œuf.</p>
+                    <p class="prix">9 DT</p>
+                </article>
+
+                <article class="carte-plat">
+                    <img src="images/Salade Méchouia.jfif" alt="Salade méchouia">
+                    <h3>Salade Méchouia</h3>
+                    <p>Poivrons et tomates grillés, huile d'olive et harissa maison.</p>
+                    <p class="prix">11 DT</p>
+                </article>
+
+                <article class="carte-plat">
+                    <img src="images/ojja.aux.fruits.de.mer.jpg" alt="Ojja fruits de mer">
+                    <h3>Ojja Fruits de Mer</h3>
+                    <p>Sauce tomate épicée à l'ail, crevettes et calamars.</p>
+                    <p class="prix">28 DT</p>
+                </article>
+
+                <article class="carte-plat">
+                    <img src="images/Grillades Mixtes.jpg" alt="Grillades mixtes">
+                    <h3>Grillades Mixtes</h3>
+                    <p>Brochettes d'agneau, merguez maison et légumes grillés.</p>
+                    <p class="prix">32 DT</p>
+                </article>
+
+                <article class="carte-plat">
+                    <img src="images/Duo Makroudh & Thé.webp" alt="Makroudh et thé">
+                    <h3>Duo Makroudh &amp; Thé</h3>
+                    <p>Pâtisseries de semoule aux dattes avec thé vert aux pignons.</p>
+                    <p class="prix">10 DT</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="apropos">
+            <h2>À propos</h2>
+            <img src="images/au-coeur-de-la-medina.jpg" alt="Salle du restaurant Dar El Medina" class="img-flottante">
+            <p>Fondé en 2012, Dar El Medina perpétue l'art culinaire tunisien transmis de génération en génération. Chaque recette met à l'honneur les épices locales et l'huile d'olive du terroir.</p>
+            <p>Notre équipe vous accueille dans un cadre chaleureux pour vos déjeuners et dîners en famille ou entre amis.</p>
+        </section>
+
+        <section id="reservation">
+            <h2>Réserver une table</h2>
+            <form id="form-reservation">
+                <fieldset>
+                    <legend>Vos coordonnées</legend>
+
+                    <label for="nom">Nom complet :</label>
+                    <input type="text" id="nom" name="nom" placeholder="Ex : Amira Ben Ali">
+                    <p class="erreur" id="err-nom"></p>
+
+                    <label for="date">Date :</label>
+                    <input type="date" id="date" name="date">
+                    <p class="erreur" id="err-date"></p>
+
+                    <label for="personnes">Nombre de personnes :</label>
+                    <input type="number" id="personnes" name="personnes" min="1" max="20">
+                    <p class="erreur" id="err-personnes"></p>
+
+                    <input type="submit" value="Confirmer la réservation" class="bouton">
+                    <p id="message-confirmation"></p>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <footer id="pied-page">
+        <div class="grille-pied">
+            <div>
+                <h3>Dar El Medina</h3>
+                <p>Cuisine traditionnelle tunisienne.</p>
+            </div>
+            <div>
+                <h3>Horaires</h3>
+                <p>Lun - Ven : 12h00 - 23h00</p>
+                <p>Sam - Dim : 12h00 - 00h00</p>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p>18 Rue de la Kasbah, Tunis</p>
+                <p>Tél : +216 71 000 123</p>
+            </div>
+        </div>
+        <p class="copyright">2026 Dar El Medina - Tous droits réservés.</p>
+    </footer>
+</body>
+</html>

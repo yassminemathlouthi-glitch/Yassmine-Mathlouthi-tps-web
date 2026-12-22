@@ -1,0 +1,251 @@
+/* Feuille de style du restaurant */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #faf7f2;
+    color: #2b211c;
+    margin: 0;
+    padding: 0;
+}
+
+.conteneur {
+    width: 90%;
+    margin: 0 auto;
+}
+
+#entete {
+    background-color: #2b211c;
+    color: #ffffff;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+}
+
+#logo {
+    display: inline-block;
+    margin: 0;
+    font-size: 24px;
+    color: #f3c6a5;
+}
+
+#btn-menu {
+    display: none;
+    background-color: #b85c38;
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    padding: 8px 14px;
+    cursor: pointer;
+    float: right;
+}
+
+#navigation {
+    float: right;
+    margin-top: 4px;
+}
+
+#navigation a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 18px;
+    font-weight: bold;
+}
+
+#navigation a:hover {
+    color: #f3c6a5;
+    text-decoration: underline;
+}
+
+#accueil {
+    background-color: #5c3222;
+    color: #ffffff;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+#accueil h2 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.bouton {
+    display: inline-block;
+    background-color: #b85c38;
+    color: #ffffff;
+    padding: 10px 20px;
+    border: 2px solid #b85c38;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.bouton:hover {
+    background-color: #8e4226;
+}
+
+#carte,
+#apropos,
+#reservation {
+    width: 90%;
+    margin: 40px auto;
+}
+
+h2 {
+    color: #8e4226;
+    border-bottom: 2px solid #b85c38;
+    padding-bottom: 6px;
+}
+
+.grille-plats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 20px;
+    margin-top: 20px;
+}
+
+.carte-plat {
+    background-color: #ffffff;
+    border: 1px solid #d9cec3;
+    padding: 15px;
+    text-align: center;
+}
+
+.carte-plat:hover {
+    border: 2px solid #b85c38;
+}
+
+.carte-plat img {
+    width: 100%;
+    height: 180px;
+}
+
+.prix {
+    color: #b85c38;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+#apropos {
+    overflow: hidden;
+    background-color: #ffffff;
+    border: 1px solid #d9cec3;
+    padding: 20px;
+}
+
+.img-flottante {
+    float: right;
+    width: 300px;
+    margin-left: 20px;
+    border: 2px solid #b85c38;
+}
+
+fieldset {
+    background-color: #ffffff;
+    border: 2px solid #b85c38;
+    padding: 20px;
+}
+
+legend {
+    color: #8e4226;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="date"],
+input[type="number"] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 4px;
+    border: 1px solid #a89b91;
+}
+
+input:focus {
+    border: 2px solid #b85c38;
+}
+
+.erreur {
+    color: red;
+    font-size: 14px;
+    margin: 4px 0;
+}
+
+#message-confirmation {
+    color: green;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+#pied-page {
+    background-color: #2b211c;
+    color: #ffffff;
+    padding: 25px 5%;
+    margin-top: 40px;
+}
+
+.grille-pied {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 20px;
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid #6e5f57;
+    padding-top: 12px;
+    margin-top: 15px;
+    font-size: 14px;
+}
+/* Tablette */
+@media (max-width: 900px) {
+    .grille-plats,
+    .grille-pied {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .img-flottante {
+        width: 220px;
+    }
+}
+
+/* Téléphone */
+@media (max-width: 600px) {
+    #btn-menu {
+        display: inline-block;
+    }
+
+    #navigation {
+        display: none;
+        float: none;
+        width: 100%;
+        margin-top: 12px;
+        text-align: center;
+    }
+
+    #navigation a {
+        display: block;
+        margin: 8px 0;
+        padding: 6px 0;
+        border-top: 1px solid #6e5f57;
+    }
+
+    .grille-plats,
+    .grille-pied {
+        grid-template-columns: 1fr;
+    }
+
+    .img-flottante {
+        float: none;
+        width: 100%;
+        margin: 0 0 15px 0;
+    }
+
+    #accueil h2 {
+        font-size: 26px;
+    }
+}
