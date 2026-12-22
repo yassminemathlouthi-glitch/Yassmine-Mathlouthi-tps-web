@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convertisseur d'unités</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <script type="text/javascript" src="script.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <header id="entete-conv">
+        <h1>Convertisseur d'unités</h1>
+        <p>Longueur, Masse et Température</p>
+    </header>
+
+    <main id="conteneur-conv">
+        <section id="bloc-formulaire">
+            <label for="categorie">Catégorie :</label>
+            <select id="categorie">
+                <option value="longueur">Longueur</option>
+                <option value="masse">Masse</option>
+                <option value="temperature">Température</option>
+            </select>
+
+            <label for="valeur">Valeur à convertir :</label>
+            <input type="text" id="valeur" placeholder="Ex : 100">
+
+            <div class="grille-unites">
+                <div>
+                    <label for="unite-depart">Unité de départ :</label>
+                    <select id="unite-depart"></select>
+                </div>
+
+                <div class="zone-inverser">
+                    <button type="button" id="btn-inverser">⇄ Inverser</button>
+                </div>
+
+                <div>
+                    <label for="unite-arrivee">Unité d'arrivée :</label>
+                    <select id="unite-arrivee"></select>
+                </div>
+            </div>
+
+            <button type="button" id="btn-convertir">Convertir</button>
+
+            <p id="message-erreur" class="erreur"></p>
+
+            <div id="zone-resultat">
+                <p>Résultat :</p>
+                <p id="resultat-valeur">-</p>
+            </div>
+        </section>
+    </main>
+
+    <footer id="pied-conv">
+        <p><a href="index.html">Retour à l'accueil</a></p>
+    </footer>
+</body>
+</html>
